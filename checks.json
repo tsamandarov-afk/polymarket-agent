@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:01:31.402562+00:00",
+ "generated": "2026-12-11T20:16:50.384507+00:00",
  "ok": 25,
  "total": 34,
  "results": [
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-11T20:01 UTC"
+   "detail": "обновлено 2026-12-11T20:16 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -103,7 +103,7 @@
    "group": "Polymarket 5m",
    "name": "Новые ставки без ZEC",
    "ok": true,
-   "detail": "новых ставок: 515"
+   "detail": "новых ставок: 516"
   },
   {
    "group": "Polymarket 5m",
@@ -115,7 +115,7 @@
    "group": "Polymarket 5m",
    "name": "Нет слишком дорогих ставок в итогах",
    "ok": false,
-   "detail": "в итогах 640 ставок"
+   "detail": "в итогах 641 ставок"
   },
   {
    "group": "Polymarket 5m",
@@ -163,7 +163,7 @@
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-11T20:00 UTC"
+   "detail": "обновлено 2026-12-11T20:15 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -175,7 +175,7 @@
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 13.3, %B 0.035"
+   "detail": "SOL RSI 10.2, %B -0.051"
   },
   {
    "group": "Polymarket 15m",
@@ -187,7 +187,7 @@
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 32.3, %B 0.047"
+   "detail": "SOL RSI 22.2, %B 0.061"
   },
   {
    "group": "Polymarket 5m",
