@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T20:16:50.384507+00:00",
- "ok": 25,
+ "generated": "2026-12-12T06:49:45.160289+00:00",
+ "ok": 24,
  "total": 34,
  "results": [
   {
@@ -31,7 +31,7 @@
    "group": "Polymarket 15m",
    "name": "Новые ставки без ZEC",
    "ok": true,
-   "detail": "новых ставок: 333"
+   "detail": "новых ставок: 334"
   },
   {
    "group": "Polymarket 15m",
@@ -43,7 +43,7 @@
    "group": "Polymarket 15m",
    "name": "Нет слишком дорогих ставок в итогах",
    "ok": false,
-   "detail": "в итогах 396 ставок"
+   "detail": "в итогах 397 ставок"
   },
   {
    "group": "Polymarket 15m",
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-11T20:16 UTC"
+   "detail": "обновлено 2026-12-12T06:15 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -121,7 +121,7 @@
    "group": "Polymarket 5m",
    "name": "Деньги: прибыль = доли − ставка − комиссия",
    "ok": true,
-   "detail": "проверено: 564"
+   "detail": "проверено: 565"
   },
   {
    "group": "Polymarket 5m",
@@ -133,7 +133,7 @@
    "group": "Polymarket 5m",
    "name": "Исход Polymarket совпадает со свечой Binance",
    "ok": true,
-   "detail": "474 из 517 (91.7%)"
+   "detail": "475 из 518 (91.7%)"
   },
   {
    "group": "Polymarket 5m",
@@ -157,25 +157,25 @@
    "group": "Polymarket 5m",
    "name": "Итоги сайта = вариант «≤ 55¢»",
    "ok": true,
-   "detail": "564 и 564"
+   "detail": "565 и 565"
   },
   {
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
-   "ok": true,
-   "detail": "обновлено 2026-12-11T20:15 UTC"
+   "ok": false,
+   "detail": "обновлено 2026-12-12T05:02 UTC"
   },
   {
    "group": "Polymarket 5m",
    "name": "Доля угаданных не ниже безубытка",
    "ok": false,
-   "detail": "угадано 49.3% из 564, средняя цена входа 0.498"
+   "detail": "угадано 49.4% из 565, средняя цена входа 0.498"
   },
   {
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 10.2, %B -0.051"
+   "detail": "SOL RSI 50.4, %B 0.791"
   },
   {
    "group": "Polymarket 15m",
@@ -187,7 +187,7 @@
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 22.2, %B 0.061"
+   "detail": "SOL RSI 50.9, %B 0.346"
   },
   {
    "group": "Polymarket 5m",
