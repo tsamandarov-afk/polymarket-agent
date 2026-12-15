@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T09:10:34.935803+00:00",
+ "generated": "2026-12-15T09:36:56.840221+00:00",
  "ok": 21,
  "total": 32,
  "results": [
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-15T09:04 UTC"
+   "detail": "обновлено 2026-12-15T09:34 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -163,7 +163,7 @@
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-15T09:04 UTC"
+   "detail": "обновлено 2026-12-15T09:33 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -175,13 +175,13 @@
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": false,
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+   "detail": "The read operation timed out"
   },
   {
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": false,
-   "detail": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+   "detail": "The read operation timed out"
   },
   {
    "group": "Kalshi (не менялся)",
