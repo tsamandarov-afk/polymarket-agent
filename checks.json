@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:43:00.204037+00:00",
+ "generated": "2026-12-16T07:18:52.199923+00:00",
  "ok": 25,
  "total": 34,
  "results": [
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-16T05:17 UTC"
+   "detail": "обновлено 2026-12-16T07:01 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -103,7 +103,7 @@
    "group": "Polymarket 5m",
    "name": "Новые ставки без ZEC",
    "ok": true,
-   "detail": "новых ставок: 530"
+   "detail": "новых ставок: 532"
   },
   {
    "group": "Polymarket 5m",
@@ -115,13 +115,13 @@
    "group": "Polymarket 5m",
    "name": "Нет слишком дорогих ставок в итогах",
    "ok": false,
-   "detail": "в итогах 655 ставок"
+   "detail": "в итогах 657 ставок"
   },
   {
    "group": "Polymarket 5m",
    "name": "Деньги: прибыль = доли − ставка − комиссия",
    "ok": true,
-   "detail": "проверено: 579"
+   "detail": "проверено: 581"
   },
   {
    "group": "Polymarket 5m",
@@ -157,25 +157,25 @@
    "group": "Polymarket 5m",
    "name": "Итоги сайта = вариант «≤ 55¢»",
    "ok": true,
-   "detail": "579 и 579"
+   "detail": "581 и 581"
   },
   {
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": false,
-   "detail": "обновлено 2026-12-16T04:42 UTC"
+   "detail": "обновлено 2026-12-16T07:01 UTC"
   },
   {
    "group": "Polymarket 5m",
    "name": "Доля угаданных не ниже безубытка",
    "ok": true,
-   "detail": "угадано 50.1% из 579, средняя цена входа 0.498"
+   "detail": "угадано 50.3% из 581, средняя цена входа 0.499"
   },
   {
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 61.4, %B 0.91"
+   "detail": "SOL RSI 4.8, %B -0.205"
   },
   {
    "group": "Polymarket 15m",
@@ -187,7 +187,7 @@
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 48.0, %B 0.593"
+   "detail": "SOL RSI 30.4, %B -0.079"
   },
   {
    "group": "Polymarket 5m",
