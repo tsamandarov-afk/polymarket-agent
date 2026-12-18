@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:16:27.918555+00:00",
+ "generated": "2026-12-18T20:56:48.319098+00:00",
  "ok": 26,
  "total": 34,
  "results": [
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-18T18:16 UTC"
+   "detail": "обновлено 2026-12-18T20:39 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -163,7 +163,7 @@
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-18T18:15 UTC"
+   "detail": "обновлено 2026-12-18T20:39 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -175,7 +175,7 @@
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 73.5, %B 1.03"
+   "detail": "SOL RSI 33.7, %B 0.692"
   },
   {
    "group": "Polymarket 15m",
@@ -187,7 +187,7 @@
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 60.1, %B 0.898"
+   "detail": "SOL RSI 37.3, %B -0.034"
   },
   {
    "group": "Polymarket 5m",
