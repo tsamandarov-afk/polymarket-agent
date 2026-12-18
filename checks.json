@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T23:27:54.763743+00:00",
- "ok": 24,
- "total": 33,
+ "generated": "2026-12-18T00:01:30.744584+00:00",
+ "ok": 26,
+ "total": 34,
  "results": [
   {
    "group": "Общее",
@@ -31,7 +31,7 @@
    "group": "Polymarket 15m",
    "name": "Новые ставки без ZEC",
    "ok": true,
-   "detail": "новых ставок: 370"
+   "detail": "новых ставок: 373"
   },
   {
    "group": "Polymarket 15m",
@@ -43,7 +43,7 @@
    "group": "Polymarket 15m",
    "name": "Нет слишком дорогих ставок в итогах",
    "ok": false,
-   "detail": "в итогах 433 ставок"
+   "detail": "в итогах 436 ставок"
   },
   {
    "group": "Polymarket 15m",
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-17T23:01 UTC"
+   "detail": "обновлено 2026-12-18T00:01 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -103,7 +103,7 @@
    "group": "Polymarket 5m",
    "name": "Новые ставки без ZEC",
    "ok": true,
-   "detail": "новых ставок: 565"
+   "detail": "новых ставок: 566"
   },
   {
    "group": "Polymarket 5m",
@@ -115,7 +115,7 @@
    "group": "Polymarket 5m",
    "name": "Нет слишком дорогих ставок в итогах",
    "ok": false,
-   "detail": "в итогах 690 ставок"
+   "detail": "в итогах 691 ставок"
   },
   {
    "group": "Polymarket 5m",
@@ -163,7 +163,7 @@
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-17T23:00 UTC"
+   "detail": "обновлено 2026-12-18T00:00 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -174,14 +174,20 @@
   {
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
-   "ok": false,
-   "detail": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
+   "ok": true,
+   "detail": "SOL RSI 10.4, %B -0.372"
+  },
+  {
+   "group": "Polymarket 15m",
+   "name": "Других стратегий в расчёте нет",
+   "ok": true,
+   "detail": "подборов (opt_a/opt_b) нет"
   },
   {
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 4.4, %B -0.228"
+   "detail": "SOL RSI 32.9, %B 0.005"
   },
   {
    "group": "Polymarket 5m",
