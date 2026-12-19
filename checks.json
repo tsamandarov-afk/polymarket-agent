@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T03:02:31.448693+00:00",
- "ok": 26,
+ "generated": "2026-12-19T03:02:57.318970+00:00",
+ "ok": 25,
  "total": 34,
  "results": [
   {
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-19T02:45 UTC"
+   "detail": "обновлено 2026-12-19T03:02 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -162,7 +162,7 @@
   {
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
-   "ok": true,
+   "ok": false,
    "detail": "обновлено 2026-12-19T02:45 UTC"
   },
   {
