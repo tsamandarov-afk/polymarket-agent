@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T23:42:10.234956+00:00",
- "ok": 26,
- "total": 34,
+ "generated": "2026-12-19T01:02:29.287360+00:00",
+ "ok": 24,
+ "total": 33,
  "results": [
   {
    "group": "Общее",
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-18T23:39 UTC"
+   "detail": "обновлено 2026-12-19T00:36 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -163,7 +163,7 @@
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-18T23:36 UTC"
+   "detail": "обновлено 2026-12-19T00:42 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -174,20 +174,14 @@
   {
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
-   "ok": true,
-   "detail": "SOL RSI 52.2, %B 0.638"
-  },
-  {
-   "group": "Polymarket 15m",
-   "name": "Других стратегий в расчёте нет",
-   "ok": true,
-   "detail": "подборов (opt_a/opt_b) нет"
+   "ok": false,
+   "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
   },
   {
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 68.8, %B 0.398"
+   "detail": "SOL RSI 56.7, %B 0.958"
   },
   {
    "group": "Polymarket 5m",
