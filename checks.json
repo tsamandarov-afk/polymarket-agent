@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:31:27.991389+00:00",
+ "generated": "2026-12-22T10:01:27.580916+00:00",
  "ok": 26,
  "total": 34,
  "results": [
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-22T09:31 UTC"
+   "detail": "обновлено 2026-12-22T10:01 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -121,7 +121,7 @@
    "group": "Polymarket 5m",
    "name": "Деньги: прибыль = доли − ставка − комиссия",
    "ok": true,
-   "detail": "проверено: 668"
+   "detail": "проверено: 671"
   },
   {
    "group": "Polymarket 5m",
@@ -133,7 +133,7 @@
    "group": "Polymarket 5m",
    "name": "Исход Polymarket совпадает со свечой Binance",
    "ok": true,
-   "detail": "567 из 619 (91.6%)"
+   "detail": "570 из 622 (91.6%)"
   },
   {
    "group": "Polymarket 5m",
@@ -157,25 +157,25 @@
    "group": "Polymarket 5m",
    "name": "Итоги сайта = вариант «≤ 55¢»",
    "ok": true,
-   "detail": "668 и 668"
+   "detail": "671 и 671"
   },
   {
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-22T09:30 UTC"
+   "detail": "обновлено 2026-12-22T10:00 UTC"
   },
   {
    "group": "Polymarket 5m",
    "name": "Доля угаданных не ниже безубытка",
    "ok": true,
-   "detail": "угадано 50.1% из 668, средняя цена входа 0.497"
+   "detail": "угадано 50.4% из 671, средняя цена входа 0.497"
   },
   {
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 85.9, %B 0.825"
+   "detail": "SOL RSI 44.5, %B 0.621"
   },
   {
    "group": "Polymarket 15m",
@@ -187,7 +187,7 @@
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 68.7, %B 0.967"
+   "detail": "SOL RSI 37.9, %B 0.401"
   },
   {
    "group": "Polymarket 5m",
