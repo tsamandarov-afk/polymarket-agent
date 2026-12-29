@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T20:31:28.901924+00:00",
- "ok": 25,
- "total": 34,
+ "generated": "2026-12-29T05:26:42.244757+00:00",
+ "ok": 22,
+ "total": 33,
  "results": [
   {
    "group": "Общее",
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-28T20:31 UTC"
+   "detail": "обновлено 2026-12-29T04:26 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -162,8 +162,8 @@
   {
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
-   "ok": true,
-   "detail": "обновлено 2026-12-28T20:30 UTC"
+   "ok": false,
+   "detail": "обновлено 2026-12-29T02:58 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -175,7 +175,7 @@
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 88.6, %B 1.23"
+   "detail": "SOL RSI 48.8, %B 0.799"
   },
   {
    "group": "Polymarket 15m",
@@ -186,14 +186,8 @@
   {
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
-   "ok": true,
-   "detail": "SOL RSI 53.6, %B 0.96"
-  },
-  {
-   "group": "Polymarket 5m",
-   "name": "Других стратегий в расчёте нет",
-   "ok": true,
-   "detail": "подборов (opt_a/opt_b) нет"
+   "ok": false,
+   "detail": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
   },
   {
    "group": "Kalshi (не менялся)",
