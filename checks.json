@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T07:12:12.009264+00:00",
- "ok": 24,
+ "generated": "2026-12-30T08:45:24.229058+00:00",
+ "ok": 23,
  "total": 34,
  "results": [
   {
@@ -61,7 +61,7 @@
    "group": "Polymarket 15m",
    "name": "Исход Polymarket совпадает со свечой Binance",
    "ok": true,
-   "detail": "345 из 373 (92.5%)"
+   "detail": "346 из 374 (92.5%)"
   },
   {
    "group": "Polymarket 15m",
@@ -90,8 +90,8 @@
   {
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
-   "ok": true,
-   "detail": "обновлено 2026-12-30T06:38 UTC"
+   "ok": false,
+   "detail": "обновлено 2026-12-30T07:49 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -163,7 +163,7 @@
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
    "ok": false,
-   "detail": "обновлено 2026-12-30T05:15 UTC"
+   "detail": "обновлено 2026-12-30T08:25 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -175,7 +175,7 @@
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 51.7, %B 0.883"
+   "detail": "SOL RSI 82.8, %B 1.034"
   },
   {
    "group": "Polymarket 15m",
@@ -187,7 +187,7 @@
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
    "ok": true,
-   "detail": "SOL RSI 23.3, %B -0.123"
+   "detail": "SOL RSI 74.3, %B 1.309"
   },
   {
    "group": "Polymarket 5m",
