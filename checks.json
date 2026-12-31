@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T04:29:03.742845+00:00",
- "ok": 24,
- "total": 34,
+ "generated": "2026-12-31T04:59:04.299596+00:00",
+ "ok": 21,
+ "total": 32,
  "results": [
   {
    "group": "Общее",
@@ -91,7 +91,7 @@
    "group": "Polymarket 15m",
    "name": "Свежие данные на сайте",
    "ok": true,
-   "detail": "обновлено 2026-12-31T04:18 UTC"
+   "detail": "обновлено 2026-12-31T04:52 UTC"
   },
   {
    "group": "Polymarket 15m",
@@ -103,7 +103,7 @@
    "group": "Polymarket 5m",
    "name": "Новые ставки без ZEC",
    "ok": true,
-   "detail": "новых ставок: 761"
+   "detail": "новых ставок: 762"
   },
   {
    "group": "Polymarket 5m",
@@ -115,7 +115,7 @@
    "group": "Polymarket 5m",
    "name": "Нет слишком дорогих ставок в итогах",
    "ok": false,
-   "detail": "в итогах 886 ставок"
+   "detail": "в итогах 887 ставок"
   },
   {
    "group": "Polymarket 5m",
@@ -162,8 +162,8 @@
   {
    "group": "Polymarket 5m",
    "name": "Свежие данные на сайте",
-   "ok": false,
-   "detail": "обновлено 2026-12-31T03:43 UTC"
+   "ok": true,
+   "detail": "обновлено 2026-12-31T04:49 UTC"
   },
   {
    "group": "Polymarket 5m",
@@ -174,26 +174,14 @@
   {
    "group": "Polymarket 15m",
    "name": "Расчёт сигнала на живых свечах",
-   "ok": true,
-   "detail": "SOL RSI 52.6, %B 0.679"
-  },
-  {
-   "group": "Polymarket 15m",
-   "name": "Других стратегий в расчёте нет",
-   "ok": true,
-   "detail": "подборов (opt_a/opt_b) нет"
+   "ok": false,
+   "detail": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
   },
   {
    "group": "Polymarket 5m",
    "name": "Расчёт сигнала на живых свечах",
-   "ok": true,
-   "detail": "SOL RSI 32.6, %B 0.082"
-  },
-  {
-   "group": "Polymarket 5m",
-   "name": "Других стратегий в расчёте нет",
-   "ok": true,
-   "detail": "подборов (opt_a/opt_b) нет"
+   "ok": false,
+   "detail": "<urlopen error _ssl.c:1064: The handshake operation timed out>"
   },
   {
    "group": "Kalshi (не менялся)",
